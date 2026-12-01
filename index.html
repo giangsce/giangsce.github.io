@@ -159,7 +159,7 @@
 </defs>
 
 <!-- sky -->
-<rect width="1600" height="560" fill="url(#sky)"/>
+<rect x="-1400" width="4400" height="560" fill="url(#sky)"/>
 <circle cx="1385" cy="96" r="44" fill="#ffd56b"/>
 <circle cx="1385" cy="96" r="60" fill="#ffd56b" opacity=".18"><animate attributeName="r" values="56;66;56" dur="5s" repeatCount="indefinite"/></circle>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;70 0;0 0" dur="38s" repeatCount="indefinite"/><use href="#cloud" x="250" y="110"/></g>
@@ -170,19 +170,19 @@
 
 
 <!-- ===== EV delivery drone flying across ===== -->
-<g><animateTransform attributeName="transform" type="translate" values="1680 42;-80 52" dur="26s" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="2700 42;-1100 52" dur="56s" repeatCount="indefinite"/>
   <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.2s" repeatCount="indefinite"/>
     <g><animateTransform attributeName="transform" type="rotate" values="4;1;4" dur="3.2s" repeatCount="indefinite"/><use href="#drone" transform="scale(-1 1)"/></g>
   </g>
 </g>
 
 <!-- distant hills -->
-<path d="M0 360 Q160 300 340 340 T720 330 T1100 335 T1600 320 V460 H0Z" fill="#cfe5d0"/>
+<path d="M-1400 350 Q-1000 310 -700 345 T0 360 V460 H-1400Z M1600 320 Q1900 296 2200 330 T3000 325 V460 H1600Z" fill="#cfe5d0"/><path d="M0 360 Q160 300 340 340 T720 330 T1100 335 T1600 320 V460 H0Z" fill="#cfe5d0"/>
 <!-- small wind turbines on the hill behind EV charging -->
 <use href="#turbine" x="1196" y="300" transform="translate(1196 300) scale(.36) translate(-1196 -300)"/>
 <use href="#turbine" x="1252" y="284" transform="translate(1252 284) scale(.44) translate(-1252 -284)"/>
 <use href="#turbine" x="1310" y="298" transform="translate(1310 298) scale(.36) translate(-1310 -298)"/>
-<path d="M0 395 Q220 350 470 380 T980 372 T1600 368 V470 H0Z" fill="#b9dba3"/>
+<path d="M-1400 392 Q-1050 362 -700 385 T0 395 V470 H-1400Z M1600 368 Q1950 345 2300 375 T3000 370 V470 H1600Z" fill="#b9dba3"/><path d="M0 395 Q220 350 470 380 T980 372 T1600 368 V470 H0Z" fill="#b9dba3"/>
 
 <!-- ===== Generation: wind + solar ===== -->
 <use href="#turbine" x="70" y="232"/>
@@ -421,14 +421,14 @@
 </g>
 
 <!-- ground + road -->
-<rect x="0" y="452" width="1600" height="108" fill="#a7cf7c"/>
-<rect x="0" y="456" width="1600" height="30" fill="#d3d9dd"/>
-<path d="M0 471 H1600" stroke="#fff" stroke-width="2" stroke-dasharray="22 18"/>
+<rect x="-1400" y="452" width="4400" height="108" fill="#a7cf7c"/>
+<rect x="-1400" y="456" width="4400" height="30" fill="#d3d9dd"/>
+<path d="M-1400 471 H3000" stroke="#fff" stroke-width="2" stroke-dasharray="22 18"/>
 <!-- vehicles -->
-<g><animateTransform attributeName="transform" type="translate" from="-560 0" to="1260 0" dur="18s" repeatCount="indefinite"/><use href="#car" x="430" y="450" color="#0f9d9a"/></g>
-<g><animateTransform attributeName="transform" type="translate" from="-560 0" to="1260 0" dur="18s" begin="-6s" repeatCount="indefinite"/><use href="#truck" x="430" y="450"/></g>
-<g><animateTransform attributeName="transform" type="translate" from="-560 0" to="1260 0" dur="18s" begin="-12s" repeatCount="indefinite"/><use href="#emoto" x="430" y="450"/></g>
-<g transform="translate(0 10)"><g><animateTransform attributeName="transform" type="translate" from="1000 0" to="-900 0" dur="24s" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" from="-1260 0" to="1960 0" dur="31.8s" repeatCount="indefinite"/><use href="#car" x="430" y="450" color="#0f9d9a"/></g>
+<g><animateTransform attributeName="transform" type="translate" from="-1260 0" to="1960 0" dur="31.8s" begin="-6s" repeatCount="indefinite"/><use href="#truck" x="430" y="450"/></g>
+<g><animateTransform attributeName="transform" type="translate" from="-1260 0" to="1960 0" dur="31.8s" begin="-12s" repeatCount="indefinite"/><use href="#emoto" x="430" y="450"/></g>
+<g transform="translate(0 10)"><g><animateTransform attributeName="transform" type="translate" from="1700 0" to="-1600 0" dur="41.7s" repeatCount="indefinite"/>
   <g transform="translate(1440 0) scale(-1 1)">
   <rect x="660" y="438" width="120" height="30" rx="7" fill="#0b3c5d"/>
   <rect x="668" y="444" width="16" height="11" rx="2" fill="#cfe9f5"/><rect x="690" y="444" width="16" height="11" rx="2" fill="#cfe9f5"/><rect x="712" y="444" width="16" height="11" rx="2" fill="#cfe9f5"/><rect x="734" y="444" width="16" height="11" rx="2" fill="#cfe9f5"/><rect x="756" y="444" width="18" height="15" rx="2" fill="#cfe9f5"/>
@@ -437,7 +437,7 @@
   </g>
   <text x="708" y="466" font-family="Inter,Arial,sans-serif" font-size="8" font-weight="700" fill="#fff">E-BUS</text>
 </g></g>
-<g transform="translate(0 -2)"><g><animateTransform attributeName="transform" type="translate" from="760 0" to="-1000 0" dur="13s" begin="-5s" repeatCount="indefinite"/><g transform="translate(1864 0) scale(-1 1)">
+<g transform="translate(0 -2)"><g><animateTransform attributeName="transform" type="translate" from="1460 0" to="-1700 0" dur="23.3s" begin="-5s" repeatCount="indefinite"/><g transform="translate(1864 0) scale(-1 1)">
   <!-- e-bike (drawn facing right, mirrored to ride left) -->
   <g fill="none" stroke="#2d3a44" stroke-width="2"><circle cx="912" cy="474" r="9"/><circle cx="952" cy="474" r="9"/></g>
   <g stroke="#9aa9b4" stroke-width=".8"><path d="M903 474 H921 M912 465 V483 M906 468 L918 480 M918 468 L906 480"><animateTransform attributeName="transform" type="rotate" from="0 912 474" to="360 912 474" dur="1s" repeatCount="indefinite"/></path><path d="M943 474 H961 M952 465 V483 M946 468 L958 480 M958 468 L946 480"><animateTransform attributeName="transform" type="rotate" from="0 952 474" to="360 952 474" dur="1s" repeatCount="indefinite"/></path></g>
@@ -450,8 +450,8 @@
 </g></g></g>
 
 <!-- foreground -->
-<path d="M0 500 Q300 486 600 500 T1200 498 T1600 494 V560 H0Z" fill="#94c26a"/>
-<path d="M0 530 Q400 516 800 530 T1600 526 V560 H0Z" fill="#86b65d"/>
+<path d="M-1400 500 H0 V560 H-1400Z M1600 494 H3000 V560 H1600Z" fill="#94c26a"/><path d="M0 500 Q300 486 600 500 T1200 498 T1600 494 V560 H0Z" fill="#94c26a"/>
+<path d="M-1400 530 H0 V560 H-1400Z M1600 526 H3000 V560 H1600Z" fill="#86b65d"/><path d="M0 530 Q400 516 800 530 T1600 526 V560 H0Z" fill="#86b65d"/>
 <use href="#tree" x="120" y="506"/><use href="#tree" x="380" y="512"/><use href="#tree" x="560" y="504"/>
 <use href="#tree" x="860" y="510"/><use href="#tree" x="1080" y="506"/><use href="#tree" x="1300" y="510"/><use href="#tree" x="1520" y="504"/>
 <use href="#tree" x="260" y="448" transform="translate(260 448) scale(.7) translate(-260 -448)"/><use href="#tree" x="1020" y="448" transform="translate(1020 448) scale(.7) translate(-1020 -448)"/>
@@ -465,6 +465,7 @@
 <!-- hover layer: cards enlarge on mouse-over (interactive when the SVG is inlined in the page) -->
 <g class="rd-hover-layer"><a class="rd-hover" href="research.html" aria-label="XRD structure analysis"><use href="#cXRD" x="277" y="95"/></a><a class="rd-hover" href="research.html" aria-label="Li/Na-ion batteries"><use href="#cCell" x="429" y="95"/></a><a class="rd-hover" href="research.html" aria-label="Voltage profile"><use href="#cV" x="581" y="95"/></a><a class="rd-hover" href="research.html" aria-label="EIS Nyquist plot"><use href="#cEIS" x="733" y="95"/></a></g>
 </svg>
+  <script>(function(){var s=document.querySelector('.hero-svg');if(!s)return;function fit(){var w=s.clientWidth,h=s.clientHeight;if(!w||!h)return;var r=w/h;s.setAttribute('preserveAspectRatio',r>1600/560?'xMidYMax meet':(r<1.9?'xMinYMax slice':'xMidYMax slice'))}fit();window.addEventListener('resize',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(s);var hd=document.querySelector('.site-header');if(hd)document.documentElement.style.setProperty('--hdr',hd.offsetHeight+'px')})();</script>
 </section>
 
 <section class="section">

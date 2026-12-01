@@ -287,3 +287,13 @@ nav a.active{color:var(--accent-dark);box-shadow:inset 0 -2px 0 var(--accent)}
 /* font: Montserrat for headings, Inter for body/menu/buttons */
 :root{--serif:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif}
 h1,h2,h3,.section-title{letter-spacing:-.01em}
+
+/* hero: fit any screen ratio (JS switches meet/slice) and keep the whole scene above the fold on desktop */
+@media (min-width:1000px) and (min-aspect-ratio:4/3){
+  .hero{display:flex;flex-direction:column;height:calc(100vh - var(--hdr,65px));min-height:560px;max-height:1240px}
+  .hero-inner{padding-top:clamp(28px,5vh,72px);padding-bottom:0;flex:0 0 auto}
+  .hero h1{font-size:clamp(2.1rem,min(4.4vw,6.4vh),3.8rem);max-width:24ch;margin-bottom:14px}
+  .hero .lead{margin-bottom:18px}
+  .hero-img.hero-svg{flex:1 1 0;height:auto;min-height:260px;max-height:none}
+}
+@media (max-width:640px){.hero-img.hero-svg{height:clamp(240px,62vw,360px)}}
