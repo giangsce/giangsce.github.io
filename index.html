@@ -331,12 +331,15 @@
 <!-- ===== grid: pylons + lines ===== -->
 <use href="#pylon" x="745" y="300"/>
 <use href="#pylon" x="1005" y="300"/>
+<!-- distant pylons: the line runs off toward the horizon -->
+<g opacity=".8"><use href="#pylon" transform="translate(1175 312.8) scale(.28)"/><use href="#pylon" transform="translate(1228 325.6) scale(.16)"/></g>
+<g fill="none" stroke="#8d99a3" stroke-linecap="round"><path d="M1233.4 327.8 Q1258 333 1290 331" stroke-width="1" opacity=".55"/><path d="M1232.5 332 Q1258 337 1288 336" stroke-width="1" opacity=".4"/></g>
 <g fill="none" stroke="#8d99a3" stroke-width="1.4">
-  <path id="wire1" d="M711 314 Q745 321 779 314 Q875 336 971 314 Q1005 321 1039 314 Q1078 328 1100 381"/>
-  <path d="M717 340 Q745 345 773 340 Q875 360 977 340 Q1005 345 1033 340 Q1070 352 1094 377"/>
+  <path id="wire1" d="M711 314 Q745 321 779 314 Q875 336 971 314 Q1005 321 1039 314 Q1105 332 1165.5 316.7 Q1175 318.5 1184.5 316.7 Q1205 325 1222.6 327.8"/>
+  <path d="M717 340 Q745 345 773 340 Q875 360 977 340 Q1005 345 1033 340 Q1102 344 1167.2 324 Q1175 325.5 1182.8 324 Q1205 332 1223.5 332"/>
 </g>
 <!-- energy flow (animated) -->
-<path id="flow" d="M711 314 Q745 321 779 314 Q875 336 971 314 Q1005 321 1039 314 Q1078 328 1100 381" fill="none" stroke="#ffcf3f" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 14" opacity=".95">
+<path id="flow" d="M711 314 Q745 321 779 314 Q875 336 971 314 Q1005 321 1039 314 Q1105 332 1165.5 316.7 Q1175 318.5 1184.5 316.7 Q1205 325 1222.6 327.8" fill="none" stroke="#ffcf3f" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 14" opacity=".95">
   <animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.2s" repeatCount="indefinite"/>
 </path>
 
