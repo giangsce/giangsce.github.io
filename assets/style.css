@@ -297,3 +297,6 @@ h1,h2,h3,.section-title{letter-spacing:-.01em}
   .hero-img.hero-svg{flex:1 1 0;height:auto;min-height:260px;max-height:none}
 }
 @media (max-width:640px){.hero-img.hero-svg{height:clamp(240px,62vw,360px)}}
+/* Open Access chip: OA orange (#F58020) with dark text for contrast */
+.pub-link.oa{background:#f58020;border-color:#f58020;color:#111;font-weight:700}
+.pub-link.oa:hover{background:#e06d10;border-color:#e06d10;color:#111}
