@@ -301,3 +301,7 @@ h1,h2,h3,.section-title{letter-spacing:-.01em}
 .pub-link.oa{background:#f9bb87;border-color:#f9bb87;color:#111;font-weight:700}
 .pub-link.oa:hover{background:#f5a466;border-color:#f5a466;color:#111}
 .pub-meta .tag{margin-left:0}
+.pub-meta .if-badge,.pub-meta .pub-link,.pub-meta .tag{font-size:1em;line-height:1.6;padding:2px 11px;border-width:1px;border-style:solid;margin:0}
+.pub-meta .if-badge,.pub-meta .tag{border-color:transparent}
+.pub-meta .tag{font-weight:600}
+.pub-meta .if-badge sub{line-height:0}
