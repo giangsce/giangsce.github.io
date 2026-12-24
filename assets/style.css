@@ -310,3 +310,4 @@ h1,h2,h3,.section-title{letter-spacing:-.01em}
 .news-imgs{align-items:flex-start}.news-imgs .news-img{width:200px;height:150px;object-fit:cover;object-position:center 30%}
 .news-img{width:280px;max-width:100%;height:210px;object-fit:cover;object-position:center 30%}
 .news-imgs .news-img{width:200px;height:150px}
+.news-img[src*="uou-bridges-2026"]{object-position:center 64%}.news-img[src*="cnu-visit-2026b"]{object-position:60% 72%}.news-img[src*="manchester-2026a"]{object-position:center 62%}.news-img[src*="yazami-2025b"]{object-position:center 76%}.news-img[src*="glovebox"]{object-position:center 45%}.news-img[src*="meng-2025"]{object-position:center 40%}.news-img[src*="manchester-2026d"]{object-position:center 35%}
