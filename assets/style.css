@@ -305,3 +305,4 @@ h1,h2,h3,.section-title{letter-spacing:-.01em}
 .pub-meta .if-badge,.pub-meta .tag{border-color:transparent}
 .pub-meta .tag{font-weight:600}
 .pub-meta .if-badge sub{line-height:0}
+.news-img{display:block;width:100%;max-width:280px;height:auto;margin-top:10px;border-radius:10px;border:1px solid var(--line)}
