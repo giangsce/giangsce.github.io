@@ -307,3 +307,4 @@ h1,h2,h3,.section-title{letter-spacing:-.01em}
 .pub-meta .if-badge sub{line-height:0}
 .news-img{display:block;width:100%;max-width:280px;height:auto;margin-top:10px;border-radius:10px;border:1px solid var(--line)}
 .news-imgs{display:flex;flex-wrap:wrap;gap:10px}.news-imgs .news-img{max-width:200px}
+.news-imgs{align-items:flex-start}.news-imgs .news-img{width:200px;height:150px;object-fit:cover;object-position:center 30%}
