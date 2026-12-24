@@ -314,3 +314,4 @@ h1,h2,h3,.section-title{letter-spacing:-.01em}
 .news-img[src*="thuc-quyen-2024"]{width:373px;object-position:center 60%}.news-img[src*="research-day-2026"]{width:315px}
 .news-img[src*="truong-2024"]{object-position:center 70%}
 .news-img[src*="ecs-2023a"]{object-position:center 62%}.news-img[src*="ecs-2023b"]{object-position:center 63%}
+.news-imgs .news-img[src*="ecs-2023a"]{width:200px;height:200px;object-position:center}.news-imgs .news-img[src*="ecs-2023b"]{width:113px;height:200px;object-position:center}
